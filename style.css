@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100000;
+    align-items: center;
+    gap: 200px;
+}
+
+#header{
+    display: flex;
+    padding: 10px;
+    background-color: aqua;
+    width: 100%;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px 30px;
+
+}
+
+#title {
+    display: flex;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 20px solid coral;
+    width: "788px";
+    height: "788px";
+}
+
+button {
+    background-color: #3882f6;
+    padding: 8px 32px;
+    justify-self: center;
+    border: 1px solid #F9FAF8;
+    border-radius: 10px;
+    color: #F9FAF8;
+    font-weight: bold;
+}
